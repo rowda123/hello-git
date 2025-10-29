@@ -1,3 +1,6 @@
 I am learning Git basics
 this file contains my notes
 training Git
+##Summary
+Git is a too for software development
+branches allow to work for specific parts of a projectt
