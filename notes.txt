@@ -1,3 +1,7 @@
 I am learning Git basics
 this file contains my notes
 training Git
+## Summary
+Different version from main
+## Insights
+New section added from main
