@@ -2,6 +2,6 @@ I am learning Git basics
 this file contains my notes
 training Git
 ## Summary
-Different version from main
+Git is important for software development
 ## Insights
 New section added from main
